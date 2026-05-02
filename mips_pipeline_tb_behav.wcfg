@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="mips_pipeline_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="mips_pipeline_tb" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="84750fs"></ZoomStartTime>
+      <ZoomEndTime time="358351fs"></ZoomEndTime>
+      <Cursor1Time time="192400fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="96"></NameColumnWidth>
+      <ValueColumnWidth column_width="72"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="46" />
+   <wvobject fp_name="/mips_pipeline_tb/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/dbg_if_id_instr" type="array">
+      <obj_property name="ElementShortName">dbg_if_id_instr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dbg_if_id_instr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/dbg_if_id_npc" type="array">
+      <obj_property name="ElementShortName">dbg_if_id_npc[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dbg_if_id_npc[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/dbg_id_ex_wb" type="array">
+      <obj_property name="ElementShortName">dbg_id_ex_wb[1:0]</obj_property>
+      <obj_property name="ObjectShortName">dbg_id_ex_wb[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/dbg_id_ex_mem" type="array">
+      <obj_property name="ElementShortName">dbg_id_ex_mem[2:0]</obj_property>
+      <obj_property name="ObjectShortName">dbg_id_ex_mem[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/dbg_id_ex_execute" type="array">
+      <obj_property name="ElementShortName">dbg_id_ex_execute[3:0]</obj_property>
+      <obj_property name="ObjectShortName">dbg_id_ex_execute[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/dbg_id_ex_npc" type="array">
+      <obj_property name="ElementShortName">dbg_id_ex_npc[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dbg_id_ex_npc[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/dbg_id_ex_readdat1" type="array">
+      <obj_property name="ElementShortName">dbg_id_ex_readdat1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dbg_id_ex_readdat1[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/dbg_id_ex_readdat2" type="array">
+      <obj_property name="ElementShortName">dbg_id_ex_readdat2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dbg_id_ex_readdat2[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/dbg_id_ex_sign_ext" type="array">
+      <obj_property name="ElementShortName">dbg_id_ex_sign_ext[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dbg_id_ex_sign_ext[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/dbg_id_ex_rt" type="array">
+      <obj_property name="ElementShortName">dbg_id_ex_rt[4:0]</obj_property>
+      <obj_property name="ObjectShortName">dbg_id_ex_rt[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/dbg_id_ex_rd" type="array">
+      <obj_property name="ElementShortName">dbg_id_ex_rd[4:0]</obj_property>
+      <obj_property name="ObjectShortName">dbg_id_ex_rd[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/dbg_id_ex_funct" type="array">
+      <obj_property name="ElementShortName">dbg_id_ex_funct[5:0]</obj_property>
+      <obj_property name="ObjectShortName">dbg_id_ex_funct[5:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/dbg_ex_mem_wb" type="array">
+      <obj_property name="ElementShortName">dbg_ex_mem_wb[1:0]</obj_property>
+      <obj_property name="ObjectShortName">dbg_ex_mem_wb[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/dbg_ex_mem_mem" type="array">
+      <obj_property name="ElementShortName">dbg_ex_mem_mem[2:0]</obj_property>
+      <obj_property name="ObjectShortName">dbg_ex_mem_mem[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/dbg_ex_mem_add_result" type="array">
+      <obj_property name="ElementShortName">dbg_ex_mem_add_result[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dbg_ex_mem_add_result[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/dbg_ex_mem_zero" type="logic">
+      <obj_property name="ElementShortName">dbg_ex_mem_zero</obj_property>
+      <obj_property name="ObjectShortName">dbg_ex_mem_zero</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/dbg_ex_mem_alu_result" type="array">
+      <obj_property name="ElementShortName">dbg_ex_mem_alu_result[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dbg_ex_mem_alu_result[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/dbg_ex_mem_rdata2" type="array">
+      <obj_property name="ElementShortName">dbg_ex_mem_rdata2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dbg_ex_mem_rdata2[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/dbg_ex_mem_write_reg" type="array">
+      <obj_property name="ElementShortName">dbg_ex_mem_write_reg[4:0]</obj_property>
+      <obj_property name="ObjectShortName">dbg_ex_mem_write_reg[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/dbg_mem_read_data" type="array">
+      <obj_property name="ElementShortName">dbg_mem_read_data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dbg_mem_read_data[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/dbg_mem_alu_result" type="array">
+      <obj_property name="ElementShortName">dbg_mem_alu_result[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dbg_mem_alu_result[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/dbg_mem_write_reg" type="array">
+      <obj_property name="ElementShortName">dbg_mem_write_reg[4:0]</obj_property>
+      <obj_property name="ObjectShortName">dbg_mem_write_reg[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/dbg_mem_wb_control" type="array">
+      <obj_property name="ElementShortName">dbg_mem_wb_control[1:0]</obj_property>
+      <obj_property name="ObjectShortName">dbg_mem_wb_control[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/dbg_pcsrc" type="logic">
+      <obj_property name="ElementShortName">dbg_pcsrc</obj_property>
+      <obj_property name="ObjectShortName">dbg_pcsrc</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/dbg_regwrite" type="logic">
+      <obj_property name="ElementShortName">dbg_regwrite</obj_property>
+      <obj_property name="ObjectShortName">dbg_regwrite</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/dbg_writedata" type="array">
+      <obj_property name="ElementShortName">dbg_writedata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dbg_writedata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/dbg_writereg" type="array">
+      <obj_property name="ElementShortName">dbg_writereg[4:0]</obj_property>
+      <obj_property name="ObjectShortName">dbg_writereg[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/dbg_r1" type="array">
+      <obj_property name="ElementShortName">dbg_r1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dbg_r1[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/dbg_r2" type="array">
+      <obj_property name="ElementShortName">dbg_r2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dbg_r2[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/dbg_r3" type="array">
+      <obj_property name="ElementShortName">dbg_r3[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dbg_r3[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/dbg_pc_out" type="array">
+      <obj_property name="ElementShortName">dbg_pc_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dbg_pc_out[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/dbg_next_pc" type="array">
+      <obj_property name="ElementShortName">dbg_next_pc[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dbg_next_pc[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/dbg_instr_data" type="array">
+      <obj_property name="ElementShortName">dbg_instr_data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dbg_instr_data[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/uut/D/rf0/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/uut/D/rf0/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/uut/D/rf0/regwrite" type="logic">
+      <obj_property name="ElementShortName">regwrite</obj_property>
+      <obj_property name="ObjectShortName">regwrite</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/uut/D/rf0/rs" type="array">
+      <obj_property name="ElementShortName">rs[4:0]</obj_property>
+      <obj_property name="ObjectShortName">rs[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/uut/D/rf0/rt" type="array">
+      <obj_property name="ElementShortName">rt[4:0]</obj_property>
+      <obj_property name="ObjectShortName">rt[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/uut/D/rf0/rd" type="array">
+      <obj_property name="ElementShortName">rd[4:0]</obj_property>
+      <obj_property name="ObjectShortName">rd[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/uut/D/rf0/writedata" type="array">
+      <obj_property name="ElementShortName">writedata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">writedata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/uut/D/rf0/A_readdat1" type="array">
+      <obj_property name="ElementShortName">A_readdat1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">A_readdat1[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/uut/D/rf0/B_readdat2" type="array">
+      <obj_property name="ElementShortName">B_readdat2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">B_readdat2[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/uut/D/rf0/registers" type="array">
+      <obj_property name="ElementShortName">registers[0:31][31:0]</obj_property>
+      <obj_property name="ObjectShortName">registers[0:31][31:0]</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+   </wvobject>
+   <wvobject fp_name="/mips_pipeline_tb/uut/D/rf0/i" type="array">
+      <obj_property name="ElementShortName">i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">i[31:0]</obj_property>
+   </wvobject>
+</wave_config>
